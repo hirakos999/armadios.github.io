@@ -1,0 +1,1075 @@
+{
+ "categorie": {
+  "2050": {
+   "nome": "Vestiti",
+   "padre": null,
+   "figli": {
+    "76": "Camicie e t-shirt",
+    "79": "Maglioni e pullover",
+    "34": "Pantaloni",
+    "30": "Abbigliamento sportivo",
+    "257": "Jeans",
+    "32": "Completi e blazer",
+    "80": "Pantaloncini",
+    "85": "Calzini e intimo",
+    "84": "Costumi da bagno",
+    "83": "Altri capi di abbigliamento",
+    "2910": "Pigiama",
+    "92": "Costumi e vestiti speciali"
+   }
+  },
+  "1231": {
+   "nome": "Scarpe",
+   "padre": null,
+   "figli": {
+    "1242": "Scarpe da ginnastica",
+    "1452": "Scarpe sportive",
+    "1233": "Stivali",
+    "1238": "Scarpe formali",
+    "2656": "Scarpe da barca, loafer e mocassini",
+    "2969": "Infradito e ciabatte",
+    "2659": "Pantofole",
+    "2968": "Sandali",
+    "2970": "Zoccoli e sabot",
+    "2657": "Espadrillas"
+   }
+  },
+  "76": {
+   "nome": "Camicie e t-shirt",
+   "padre": 2050,
+   "figli": {
+    "77": "T-shirt",
+    "536": "Camicie",
+    "5492": "Polo",
+    "560": "Canottiere e t-shirt senza maniche"
+   }
+  },
+  "79": {
+   "nome": "Maglioni e pullover",
+   "padre": 2050,
+   "figli": {
+    "267": "Felpe e felpe con cappuccio",
+    "1811": "Pullover",
+    "1813": "Pullover girocollo",
+    "1812": "Felpe con zip",
+    "264": "Maglioni con scollo a V",
+    "1815": "Pullover a maglia spessa",
+    "266": "Cardigan",
+    "268": "Altro",
+    "265": "Maglioni dolcevita",
+    "1825": "Maglioni senza maniche",
+    "1814": "Maglioni lunghi"
+   }
+  },
+  "34": {
+   "nome": "Pantaloni",
+   "padre": 2050,
+   "figli": {
+    "1821": "Pantaloni della tuta",
+    "1820": "Pantaloni chino",
+    "263": "Altro",
+    "260": "Pantaloni a gamba larga",
+    "261": "Pantaloni sartoriali",
+    "259": "Pantaloni skinny",
+    "271": "Pantaloni capri"
+   }
+  },
+  "30": {
+   "nome": "Abbigliamento sportivo",
+   "padre": 2050,
+   "figli": {
+    "3267": "Maglie di squadra",
+    "582": "Tute",
+    "584": "Maglie e t-shirt",
+    "586": "Pantaloncini",
+    "587": "Accessori sportivi",
+    "583": "Pantaloni",
+    "581": "Capispalla",
+    "585": "Felpe con cappuccio e pullover",
+    "588": "Altri indumenti sportivi"
+   }
+  },
+  "257": {
+   "nome": "Jeans",
+   "padre": 2050,
+   "figli": {
+    "1819": "Jeans straight fit",
+    "1818": "Jeans slim fit",
+    "1816": "Jeans strappati",
+    "1817": "Jeans skinny"
+   }
+  },
+  "32": {
+   "nome": "Completi e blazer",
+   "padre": 2050,
+   "figli": {
+    "1786": "Giacche e blazer",
+    "1789": "Completi pantalone",
+    "1787": "Pantaloni da completo",
+    "1788": "Panciotti",
+    "1866": "Altri completi e blazer",
+    "1790": "Abiti da sposo"
+   }
+  },
+  "80": {
+   "nome": "Pantaloncini",
+   "padre": 2050,
+   "figli": {
+    "1824": "Pantaloncini in denim",
+    "1823": "Pantaloncini chino",
+    "272": "Altri pantaloncini",
+    "1822": "Pantaloncini cargo"
+   }
+  },
+  "85": {
+   "nome": "Calzini e intimo",
+   "padre": 2050,
+   "figli": {
+    "1828": "Calzini",
+    "1829": "Slip e boxer",
+    "1867": "Altre calze e intimo",
+    "1830": "Vestaglie"
+   }
+  },
+  "84": {
+   "nome": "Costumi da bagno",
+   "padre": 2050,
+   "figli": {}
+  },
+  "83": {
+   "nome": "Altri capi di abbigliamento",
+   "padre": 2050,
+   "figli": {}
+  },
+  "2910": {
+   "nome": "Pigiama",
+   "padre": 2050,
+   "figli": {
+    "2912": "Pantaloni del pigiama",
+    "2913": "Completi pigiama",
+    "2911": "Pigiama intero",
+    "2914": "Maglia del pigiama"
+   }
+  },
+  "92": {
+   "nome": "Costumi e vestiti speciali",
+   "padre": 2050,
+   "figli": {}
+  },
+  "1242": {
+   "nome": "Scarpe da ginnastica",
+   "padre": 1231,
+   "figli": {}
+  },
+  "1452": {
+   "nome": "Scarpe sportive",
+   "padre": 1231,
+   "figli": {
+    "2676": "Scarpe da calcio",
+    "2672": "Scarpe da basket",
+    "1453": "Scarpe da corsa",
+    "1467": "Scarpe per allenamento indoor",
+    "2686": "Scarpe da tennis",
+    "2678": "Scarpe e scarponi da trekking",
+    "2680": "Scarpe per calcio indoor",
+    "2674": "Scarpe da ciclismo",
+    "2681": "Stivali da moto",
+    "2682": "Pattini a rotelle e pattini in linea",
+    "2683": "Scarponi da sci",
+    "2673": "Scarpe da arrampicata",
+    "2677": "Scarpe da golf",
+    "2685": "Scarpe da nuoto",
+    "2684": "Scarponi da snowboard",
+    "2679": "Pattini da ghiaccio",
+    "2675": "Scarpe da ballo"
+   }
+  },
+  "1233": {
+   "nome": "Stivali",
+   "padre": 1231,
+   "figli": {
+    "2662": "Stivaletti con i lacci e desert boot",
+    "2664": "Stivali da lavoro",
+    "2661": "Stivaletti Chelsea e senza lacci",
+    "2663": "Stivali da neve",
+    "1795": "Stivali Wellington"
+   }
+  },
+  "1238": {
+   "nome": "Scarpe formali",
+   "padre": 1231,
+   "figli": {}
+  },
+  "2656": {
+   "nome": "Scarpe da barca, loafer e mocassini",
+   "padre": 1231,
+   "figli": {}
+  },
+  "2969": {
+   "nome": "Infradito e ciabatte",
+   "padre": 1231,
+   "figli": {}
+  },
+  "2659": {
+   "nome": "Pantofole",
+   "padre": 1231,
+   "figli": {}
+  },
+  "2968": {
+   "nome": "Sandali",
+   "padre": 1231,
+   "figli": {}
+  },
+  "2970": {
+   "nome": "Zoccoli e sabot",
+   "padre": 1231,
+   "figli": {}
+  },
+  "2657": {
+   "nome": "Espadrillas",
+   "padre": 1231,
+   "figli": {}
+  },
+  "77": {
+   "nome": "T-shirt",
+   "padre": 76,
+   "figli": {
+    "1807": "T-shirt con stampe",
+    "1806": "T-shirt semplici",
+    "1810": "T-shirt a maniche lunghe",
+    "1868": "Altre t-shirt",
+    "1808": "T-shirt a righe"
+   }
+  },
+  "536": {
+   "nome": "Camicie",
+   "padre": 76,
+   "figli": {
+    "1803": "Camicie semplici",
+    "1801": "Camicie a quadri",
+    "1804": "Maglie con stampa",
+    "1805": "Camicie a righe",
+    "1865": "Altre camicie",
+    "1802": "Camicie in denim"
+   }
+  },
+  "5492": {
+   "nome": "Polo",
+   "padre": 76,
+   "figli": {}
+  },
+  "560": {
+   "nome": "Canottiere e t-shirt senza maniche",
+   "padre": 76,
+   "figli": {}
+  },
+  "267": {
+   "nome": "Felpe e felpe con cappuccio",
+   "padre": 79,
+   "figli": {}
+  },
+  "1811": {
+   "nome": "Pullover",
+   "padre": 79,
+   "figli": {}
+  },
+  "1813": {
+   "nome": "Pullover girocollo",
+   "padre": 79,
+   "figli": {}
+  },
+  "1812": {
+   "nome": "Felpe con zip",
+   "padre": 79,
+   "figli": {}
+  },
+  "264": {
+   "nome": "Maglioni con scollo a V",
+   "padre": 79,
+   "figli": {}
+  },
+  "1815": {
+   "nome": "Pullover a maglia spessa",
+   "padre": 79,
+   "figli": {}
+  },
+  "266": {
+   "nome": "Cardigan",
+   "padre": 79,
+   "figli": {}
+  },
+  "268": {
+   "nome": "Altro",
+   "padre": 79,
+   "figli": {}
+  },
+  "265": {
+   "nome": "Maglioni dolcevita",
+   "padre": 79,
+   "figli": {}
+  },
+  "1825": {
+   "nome": "Maglioni senza maniche",
+   "padre": 79,
+   "figli": {}
+  },
+  "1814": {
+   "nome": "Maglioni lunghi",
+   "padre": 79,
+   "figli": {}
+  },
+  "1821": {
+   "nome": "Pantaloni della tuta",
+   "padre": 34,
+   "figli": {}
+  },
+  "1820": {
+   "nome": "Pantaloni chino",
+   "padre": 34,
+   "figli": {}
+  },
+  "263": {
+   "nome": "Altro",
+   "padre": 34,
+   "figli": {}
+  },
+  "260": {
+   "nome": "Pantaloni a gamba larga",
+   "padre": 34,
+   "figli": {}
+  },
+  "261": {
+   "nome": "Pantaloni sartoriali",
+   "padre": 34,
+   "figli": {}
+  },
+  "259": {
+   "nome": "Pantaloni skinny",
+   "padre": 34,
+   "figli": {}
+  },
+  "271": {
+   "nome": "Pantaloni capri",
+   "padre": 34,
+   "figli": {}
+  },
+  "3267": {
+   "nome": "Maglie di squadra",
+   "padre": 30,
+   "figli": {}
+  },
+  "582": {
+   "nome": "Tute",
+   "padre": 30,
+   "figli": {}
+  },
+  "584": {
+   "nome": "Maglie e t-shirt",
+   "padre": 30,
+   "figli": {}
+  },
+  "586": {
+   "nome": "Pantaloncini",
+   "padre": 30,
+   "figli": {}
+  },
+  "587": {
+   "nome": "Accessori sportivi",
+   "padre": 30,
+   "figli": {
+    "1470": "Sciarpe",
+    "1473": "Cappelli",
+    "1471": "Occhiali",
+    "1474": "Guanti",
+    "3050": "Polsini"
+   }
+  },
+  "583": {
+   "nome": "Pantaloni",
+   "padre": 30,
+   "figli": {}
+  },
+  "581": {
+   "nome": "Capispalla",
+   "padre": 30,
+   "figli": {}
+  },
+  "585": {
+   "nome": "Felpe con cappuccio e pullover",
+   "padre": 30,
+   "figli": {}
+  },
+  "588": {
+   "nome": "Altri indumenti sportivi",
+   "padre": 30,
+   "figli": {}
+  },
+  "1819": {
+   "nome": "Jeans straight fit",
+   "padre": 257,
+   "figli": {}
+  },
+  "1818": {
+   "nome": "Jeans slim fit",
+   "padre": 257,
+   "figli": {}
+  },
+  "1816": {
+   "nome": "Jeans strappati",
+   "padre": 257,
+   "figli": {}
+  },
+  "1817": {
+   "nome": "Jeans skinny",
+   "padre": 257,
+   "figli": {}
+  },
+  "1786": {
+   "nome": "Giacche e blazer",
+   "padre": 32,
+   "figli": {}
+  },
+  "1789": {
+   "nome": "Completi pantalone",
+   "padre": 32,
+   "figli": {}
+  },
+  "1787": {
+   "nome": "Pantaloni da completo",
+   "padre": 32,
+   "figli": {}
+  },
+  "1788": {
+   "nome": "Panciotti",
+   "padre": 32,
+   "figli": {}
+  },
+  "1866": {
+   "nome": "Altri completi e blazer",
+   "padre": 32,
+   "figli": {}
+  },
+  "1790": {
+   "nome": "Abiti da sposo",
+   "padre": 32,
+   "figli": {}
+  },
+  "1824": {
+   "nome": "Pantaloncini in denim",
+   "padre": 80,
+   "figli": {}
+  },
+  "1823": {
+   "nome": "Pantaloncini chino",
+   "padre": 80,
+   "figli": {}
+  },
+  "272": {
+   "nome": "Altri pantaloncini",
+   "padre": 80,
+   "figli": {}
+  },
+  "1822": {
+   "nome": "Pantaloncini cargo",
+   "padre": 80,
+   "figli": {}
+  },
+  "1828": {
+   "nome": "Calzini",
+   "padre": 85,
+   "figli": {}
+  },
+  "1829": {
+   "nome": "Slip e boxer",
+   "padre": 85,
+   "figli": {}
+  },
+  "1867": {
+   "nome": "Altre calze e intimo",
+   "padre": 85,
+   "figli": {}
+  },
+  "1830": {
+   "nome": "Vestaglie",
+   "padre": 85,
+   "figli": {}
+  },
+  "2912": {
+   "nome": "Pantaloni del pigiama",
+   "padre": 2910,
+   "figli": {}
+  },
+  "2913": {
+   "nome": "Completi pigiama",
+   "padre": 2910,
+   "figli": {}
+  },
+  "2911": {
+   "nome": "Pigiama intero",
+   "padre": 2910,
+   "figli": {}
+  },
+  "2914": {
+   "nome": "Maglia del pigiama",
+   "padre": 2910,
+   "figli": {}
+  },
+  "2676": {
+   "nome": "Scarpe da calcio",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2672": {
+   "nome": "Scarpe da basket",
+   "padre": 1452,
+   "figli": {}
+  },
+  "1453": {
+   "nome": "Scarpe da corsa",
+   "padre": 1452,
+   "figli": {}
+  },
+  "1467": {
+   "nome": "Scarpe per allenamento indoor",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2686": {
+   "nome": "Scarpe da tennis",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2678": {
+   "nome": "Scarpe e scarponi da trekking",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2680": {
+   "nome": "Scarpe per calcio indoor",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2674": {
+   "nome": "Scarpe da ciclismo",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2681": {
+   "nome": "Stivali da moto",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2682": {
+   "nome": "Pattini a rotelle e pattini in linea",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2683": {
+   "nome": "Scarponi da sci",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2673": {
+   "nome": "Scarpe da arrampicata",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2677": {
+   "nome": "Scarpe da golf",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2685": {
+   "nome": "Scarpe da nuoto",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2684": {
+   "nome": "Scarponi da snowboard",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2679": {
+   "nome": "Pattini da ghiaccio",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2675": {
+   "nome": "Scarpe da ballo",
+   "padre": 1452,
+   "figli": {}
+  },
+  "2662": {
+   "nome": "Stivaletti con i lacci e desert boot",
+   "padre": 1233,
+   "figli": {}
+  },
+  "2664": {
+   "nome": "Stivali da lavoro",
+   "padre": 1233,
+   "figli": {}
+  },
+  "2661": {
+   "nome": "Stivaletti Chelsea e senza lacci",
+   "padre": 1233,
+   "figli": {}
+  },
+  "2663": {
+   "nome": "Stivali da neve",
+   "padre": 1233,
+   "figli": {}
+  },
+  "1795": {
+   "nome": "Stivali Wellington",
+   "padre": 1233,
+   "figli": {}
+  },
+  "1807": {
+   "nome": "T-shirt con stampe",
+   "padre": 77,
+   "figli": {}
+  },
+  "1806": {
+   "nome": "T-shirt semplici",
+   "padre": 77,
+   "figli": {}
+  },
+  "1810": {
+   "nome": "T-shirt a maniche lunghe",
+   "padre": 77,
+   "figli": {}
+  },
+  "1868": {
+   "nome": "Altre t-shirt",
+   "padre": 77,
+   "figli": {}
+  },
+  "1808": {
+   "nome": "T-shirt a righe",
+   "padre": 77,
+   "figli": {}
+  },
+  "1803": {
+   "nome": "Camicie semplici",
+   "padre": 536,
+   "figli": {}
+  },
+  "1801": {
+   "nome": "Camicie a quadri",
+   "padre": 536,
+   "figli": {}
+  },
+  "1804": {
+   "nome": "Maglie con stampa",
+   "padre": 536,
+   "figli": {}
+  },
+  "1805": {
+   "nome": "Camicie a righe",
+   "padre": 536,
+   "figli": {}
+  },
+  "1865": {
+   "nome": "Altre camicie",
+   "padre": 536,
+   "figli": {}
+  },
+  "1802": {
+   "nome": "Camicie in denim",
+   "padre": 536,
+   "figli": {}
+  },
+  "1470": {
+   "nome": "Sciarpe",
+   "padre": 587,
+   "figli": {}
+  },
+  "1473": {
+   "nome": "Cappelli",
+   "padre": 587,
+   "figli": {}
+  },
+  "1471": {
+   "nome": "Occhiali",
+   "padre": 587,
+   "figli": {}
+  },
+  "1474": {
+   "nome": "Guanti",
+   "padre": 587,
+   "figli": {}
+  },
+  "3050": {
+   "nome": "Polsini",
+   "padre": 587,
+   "figli": {}
+  }
+ },
+ "taglie": {
+  "1231": {
+   "776": "38",
+   "777": "38,5",
+   "778": "39",
+   "779": "39,5",
+   "780": "40",
+   "781": "40,5",
+   "782": "41",
+   "783": "41,5",
+   "784": "42",
+   "785": "42,5",
+   "786": "43",
+   "787": "43,5",
+   "788": "44",
+   "789": "44,5",
+   "790": "45",
+   "791": "45,5",
+   "792": "46",
+   "793": "46,5",
+   "794": "47",
+   "795": "47,5",
+   "1190": "48",
+   "1191": "49",
+   "1327": "50",
+   "1621": "48,5",
+   "1622": "51",
+   "1623": "52",
+   "1624": "Taglia unica",
+   "1625": "Altro",
+   "2106": "EU 38",
+   "2107": "EU 38,5",
+   "2108": "EU 39",
+   "2109": "EU 39,5",
+   "2110": "EU 40",
+   "2111": "EU 40,5",
+   "2112": "EU 41",
+   "2113": "EU 41,5",
+   "2114": "EU 42",
+   "2115": "EU 42,5",
+   "2116": "EU 43",
+   "2117": "EU 43,5",
+   "2118": "EU 44",
+   "2119": "EU 44,5",
+   "2120": "EU 45",
+   "2121": "EU 45,5",
+   "2122": "EU 46",
+   "2123": "EU 46,5",
+   "2124": "EU 47",
+   "2125": "EU 47,5",
+   "2126": "EU 48",
+   "2127": "EU 48,5",
+   "2128": "EU 49",
+   "2129": "EU 50",
+   "2130": "EU 51",
+   "2131": "EU 52",
+   "2132": "Taglia unica",
+   "2133": "Altro",
+   "2134": "UK 4",
+   "2135": "UK 4,5",
+   "2136": "UK 5",
+   "2137": "UK 5,5",
+   "2138": "UK 6",
+   "2139": "UK 6,5",
+   "2140": "UK 7",
+   "2141": "UK 7,5",
+   "2142": "UK 8",
+   "2143": "UK 8,5",
+   "2144": "UK 9",
+   "2145": "UK 9,5",
+   "2146": "UK 10",
+   "2147": "UK 10,5",
+   "2148": "UK 11",
+   "2149": "UK 11,5",
+   "2150": "UK 12",
+   "2151": "UK 12,5",
+   "2152": "UK 13",
+   "2153": "UK 13,5",
+   "2154": "UK 14",
+   "2155": "UK 14,5",
+   "2156": "UK 15",
+   "2157": "UK 15,5",
+   "2158": "UK 16",
+   "2159": "UK 16,5",
+   "2160": "Taglia unica",
+   "2161": "Altro",
+   "2162": "US 5",
+   "2163": "US 5,5",
+   "2164": "US 6",
+   "2165": "US 6,5",
+   "2166": "US 7",
+   "2167": "US 7,5",
+   "2168": "US 8",
+   "2169": "US 8,5",
+   "2170": "US 9",
+   "2171": "US 9,5",
+   "2172": "US 10",
+   "2173": "US 10,5",
+   "2174": "US 11",
+   "2175": "US 11,5",
+   "2176": "US 12",
+   "2177": "US 12,5",
+   "2178": "US 13",
+   "2179": "US 13,5",
+   "2180": "US 14",
+   "2181": "US 14,5",
+   "2182": "US 15",
+   "2183": "US 15,5",
+   "2184": "US 16",
+   "2185": "US 16,5",
+   "2186": "US 17",
+   "2187": "US 17,5",
+   "2188": "Taglia unica",
+   "2189": "Altro"
+  },
+  "34": {
+   "206": "XS",
+   "207": "S",
+   "208": "M",
+   "209": "L",
+   "210": "XL",
+   "211": "XXL",
+   "212": "XXXL",
+   "213": "Taglia unica",
+   "308": "4XL",
+   "309": "5XL",
+   "1192": "6XL",
+   "1193": "7XL",
+   "1194": "8XL",
+   "1631": "IT 32 | W23",
+   "1632": "IT 34 | W24",
+   "1633": "IT 34 | W25",
+   "1634": "IT 36 | W26",
+   "1635": "IT 36 | W27",
+   "1636": "IT 38 | W28",
+   "1637": "IT 38 | W29",
+   "1638": "IT 40 | W30",
+   "1639": "IT 40 | W31",
+   "1640": "IT 42 | W32",
+   "1641": "IT 42 | W33",
+   "1642": "IT 44 | W34",
+   "1662": "IT 44 | W35",
+   "1643": "IT 46 | W36",
+   "1644": "IT 48 | W38",
+   "1645": "IT 50 | W40",
+   "1646": "IT 52 | W42",
+   "1647": "IT 54 | W44",
+   "1648": "IT 56 | W46",
+   "1649": "IT 58 | W48",
+   "1704": "IT 60 | W50",
+   "1705": "IT 62 | W52",
+   "1706": "IT 64 | W54"
+  },
+  "32": {
+   "206": "XS",
+   "207": "S",
+   "208": "M",
+   "209": "L",
+   "210": "XL",
+   "211": "XXL",
+   "212": "XXXL",
+   "213": "Taglia unica",
+   "308": "4XL",
+   "309": "5XL",
+   "1192": "6XL",
+   "1193": "7XL",
+   "1194": "8XL",
+   "1631": "IT 32 | W23",
+   "1632": "IT 34 | W24",
+   "1633": "IT 34 | W25",
+   "1634": "IT 36 | W26",
+   "1635": "IT 36 | W27",
+   "1636": "IT 38 | W28",
+   "1637": "IT 38 | W29",
+   "1638": "IT 40 | W30",
+   "1639": "IT 40 | W31",
+   "1640": "IT 42 | W32",
+   "1641": "IT 42 | W33",
+   "1642": "IT 44 | W34",
+   "1662": "IT 44 | W35",
+   "1643": "IT 46 | W36",
+   "1644": "IT 48 | W38",
+   "1645": "IT 50 | W40",
+   "1646": "IT 52 | W42",
+   "1647": "IT 54 | W44",
+   "1648": "IT 56 | W46",
+   "1649": "IT 58 | W48",
+   "1704": "IT 60 | W50",
+   "1705": "IT 62 | W52",
+   "1706": "IT 64 | W54",
+   "1583": "22",
+   "1584": "23",
+   "1585": "24",
+   "1586": "25",
+   "1587": "26",
+   "1588": "27",
+   "1589": "28",
+   "1590": "29",
+   "1591": "30",
+   "1592": "42",
+   "1593": "44",
+   "1594": "46",
+   "1595": "48",
+   "1596": "50",
+   "1597": "52",
+   "1598": "54",
+   "1599": "56",
+   "1600": "58",
+   "1692": "60",
+   "1693": "62",
+   "1694": "64",
+   "1695": "66",
+   "1696": "68",
+   "1697": "70",
+   "1698": "72",
+   "1699": "74",
+   "1700": "76",
+   "1701": "78",
+   "1601": "90",
+   "1602": "94",
+   "1603": "98",
+   "1604": "102",
+   "1605": "106",
+   "1606": "110",
+   "1607": "112",
+   "1608": "118"
+  },
+  "2050": {
+   "206": "XS",
+   "207": "S",
+   "208": "M",
+   "209": "L",
+   "210": "XL",
+   "211": "XXL",
+   "212": "XXXL",
+   "213": "Taglia unica",
+   "308": "4XL",
+   "309": "5XL",
+   "1192": "6XL",
+   "1193": "7XL",
+   "1194": "8XL",
+   "1408": "5",
+   "1409": "5,5",
+   "1410": "6",
+   "1411": "6,5",
+   "1412": "7",
+   "1413": "7,5",
+   "1414": "8",
+   "1415": "8,5",
+   "1416": "9",
+   "1417": "9,5",
+   "1418": "10",
+   "1419": "10,5",
+   "1420": "11",
+   "1421": "11,5",
+   "1422": "12",
+   "1423": "Taglia unica",
+   "1424": "XS",
+   "1425": "S",
+   "1426": "M",
+   "1427": "L",
+   "1428": "XL",
+   "1388": "XS",
+   "1389": "S",
+   "1390": "M",
+   "1391": "L",
+   "1392": "XL",
+   "1393": "XXL",
+   "1387": "Taglia unica",
+   "1373": "52",
+   "1374": "53",
+   "1375": "54",
+   "1376": "55",
+   "1377": "56",
+   "1378": "57",
+   "1379": "58",
+   "1380": "59",
+   "1381": "60",
+   "1382": "61",
+   "1383": "62",
+   "1384": "63",
+   "1385": "64",
+   "1386": "65",
+   "1631": "IT 32 | W23",
+   "1632": "IT 34 | W24",
+   "1633": "IT 34 | W25",
+   "1634": "IT 36 | W26",
+   "1635": "IT 36 | W27",
+   "1636": "IT 38 | W28",
+   "1637": "IT 38 | W29",
+   "1638": "IT 40 | W30",
+   "1639": "IT 40 | W31",
+   "1640": "IT 42 | W32",
+   "1641": "IT 42 | W33",
+   "1642": "IT 44 | W34",
+   "1662": "IT 44 | W35",
+   "1643": "IT 46 | W36",
+   "1644": "IT 48 | W38",
+   "1645": "IT 50 | W40",
+   "1646": "IT 52 | W42",
+   "1647": "IT 54 | W44",
+   "1648": "IT 56 | W46",
+   "1649": "IT 58 | W48",
+   "1704": "IT 60 | W50",
+   "1705": "IT 62 | W52",
+   "1706": "IT 64 | W54",
+   "1527": "35 cm",
+   "1528": "36 cm",
+   "1529": "37 cm",
+   "1530": "38 cm",
+   "1531": "39 cm",
+   "1532": "40 cm",
+   "1533": "41 cm",
+   "1534": "42 cm",
+   "1535": "43 cm",
+   "1536": "44 cm",
+   "1537": "45 cm",
+   "1538": "46 cm",
+   "1539": "47 cm",
+   "1540": "48 cm",
+   "1541": "49 cm",
+   "1542": "50 cm",
+   "1543": "51 cm",
+   "1544": "52 cm",
+   "1522": "XS | 36–37",
+   "1523": "S | 38–42",
+   "1524": "M | 43–46",
+   "1525": "L | 47–52",
+   "1526": "Taglia unica",
+   "1583": "22",
+   "1584": "23",
+   "1585": "24",
+   "1586": "25",
+   "1587": "26",
+   "1588": "27",
+   "1589": "28",
+   "1590": "29",
+   "1591": "30",
+   "1592": "42",
+   "1593": "44",
+   "1594": "46",
+   "1595": "48",
+   "1596": "50",
+   "1597": "52",
+   "1598": "54",
+   "1599": "56",
+   "1600": "58",
+   "1692": "60",
+   "1693": "62",
+   "1694": "64",
+   "1695": "66",
+   "1696": "68",
+   "1697": "70",
+   "1698": "72",
+   "1699": "74",
+   "1700": "76",
+   "1701": "78",
+   "1601": "90",
+   "1602": "94",
+   "1603": "98",
+   "1604": "102",
+   "1605": "106",
+   "1606": "110",
+   "1607": "112",
+   "1608": "118"
+  }
+ }
+}

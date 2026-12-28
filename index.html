@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Armadio</title>
+  <meta name="description" content="Ricerche Vinted pronte nella mia taglia, per modello e per marca.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23263238'/%3E%3Cpath d='M16 7a3 3 0 0 1 3 3c0 1.4-1 2.2-2 2.8V14l10 6.5c1 .7.6 2.5-.7 2.5H5.7c-1.3 0-1.7-1.8-.7-2.5L15 14v-2.2' fill='none' stroke='%23fff' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="top">
+    <div class="brand">
+      <span class="logo" aria-hidden="true"></span>
+      <div>
+        <h1>Armadio</h1>
+        <p class="sub">Ricerche Vinted pronte, nella mia taglia</p>
+      </div>
+    </div>
+    <nav class="sezioni" aria-label="Sezioni">
+      <button class="sez attivo" data-sez="cerca">Cerca</button>
+      <button class="sez" data-sez="armadio">Il mio armadio</button>
+    </nav>
+  </header>
+
+  <main id="cerca">
+    <section class="filtri" aria-label="Filtri di ricerca">
+      <div class="riga">
+        <span class="etichetta">Condizioni</span>
+        <div class="chips" id="condizioni"></div>
+      </div>
+      <div class="riga">
+        <label class="etichetta" for="ordine">Ordine</label>
+        <select id="ordine">
+          <option value="newest_first">Più recenti</option>
+          <option value="relevance">Rilevanza</option>
+          <option value="price_low_to_high">Prezzo crescente</option>
+        </select>
+        <label class="etichetta" for="prezzo">Max €</label>
+        <input id="prezzo" type="number" min="0" step="10" placeholder="nessuno" inputmode="numeric">
+        <label class="spunta"><input type="checkbox" id="taglia-larga"> anche taglia vicina</label>
+      </div>
+      <div class="riga">
+        <input id="filtro" type="search" placeholder="Filtra modelli: half zip, rugby, desert…" aria-label="Filtra modelli">
+      </div>
+    </section>
+
+    <nav class="categorie" id="categorie" aria-label="Categorie"></nav>
+    <p class="nota-taglia" id="nota-taglia"></p>
+    <section class="griglia" id="griglia" aria-live="polite"></section>
+  </main>
+
+  <main id="armadio" hidden>
+    <section class="presto">
+      <h2>Il mio armadio</h2>
+      <p>In arrivo: foto dei miei capi, ordinati per stile, colore e modello, con le combinazioni che funzionano
+        (armocromia, body shape e regole di abbinamento).</p>
+      <p>Ogni modello del catalogo ha già il suo <strong>gancio</strong>: un livello di formalità e una famiglia di stile.
+        Due capi si abbinano se la formalità è vicina e lo stile è compatibile: per esempio le sneakers in tela
+        vanno con jeans e chino, non con il pantalone in flanella.</p>
+    </section>
+  </main>
+
+  <dialog id="scheda" class="scheda" aria-label="Personalizza ricerca"></dialog>
+
+  <footer class="piede">
+    <span>I link aprono Vinted con categoria, taglia e condizioni già impostate.</span>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="prezzi.js"></script>
+  <script src="marche_id.js"></script>
+  <script src="immagini.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
